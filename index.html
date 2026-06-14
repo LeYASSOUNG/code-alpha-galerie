@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Galerie — CodeAlpha</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header>
+  <span class="brand-tag">CodeAlpha — Tâche 1</span>
+  <h1>Galerie <span>Photo</span></h1>
+</header>
+
+<nav class="filters">
+  <div class="filter-group">
+    <button class="filter-btn active" data-cat="all">Tout</button>
+    <button class="filter-btn" data-cat="nature">Nature</button>
+    <button class="filter-btn" data-cat="architecture">Architecture</button>
+    <button class="filter-btn" data-cat="animaux">Animaux</button>
+    <button class="filter-btn" data-cat="voyage">Voyage</button>
+    <button class="filter-btn" data-cat="favoris">Favoris ♡</button>
+  </div>
+  <input type="search" id="search-bar" class="search-bar" placeholder="Rechercher..." />
+</nav>
+
+<div class="gallery" id="gallery">
+  <!-- Cards injected by JS -->
+</div>
+
+<p class="empty" id="empty">Aucune image dans cette catégorie.</p>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-nav" id="lb-prev">&#8249;</button>
+
+  <div class="lb-content">
+    <div class="lb-img-wrap">
+      <img id="lb-img" src="" alt=""/>
+    </div>
+    <div class="lb-info">
+      <div class="lb-cat" id="lb-cat"></div>
+      <div class="lb-title" id="lb-title"></div>
+      <div class="lb-counter" id="lb-counter"></div>
+      <div class="lb-actions">
+        <button id="lb-play" class="lb-action" title="Diaporama">▶</button>
+        <button id="lb-fav" class="lb-action" title="Ajouter aux favoris">♡</button>
+        <a href="#" id="lb-download" class="lb-download" download title="Télécharger">⬇</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="lb-nav" id="lb-next">&#8250;</button>
+  <button class="lb-close" id="lb-close">&#10005;</button>
+</div>
+
+<script src="scripte.js" defer></script>
+</body>
+</html>
